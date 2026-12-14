@@ -1,7 +1,10 @@
 name: Suggest a resource
-description: Add a useful source of Neotropolis lore.
+description: Share a useful piece of Neotropolis lore or history.
 title: "Add resource: "
 body:
+  - type: markdown
+    attributes:
+      value: Thanks for helping people find more of Neo. A useful link and a little context are enough to start. Your own work is welcome.
   - type: input
     id: title
     attributes:
@@ -12,35 +15,43 @@ body:
     id: url
     attributes:
       label: Direct public URL
+      description: Link to material its creator has made public or permitted others to share.
     validations:
       required: true
+  - type: input
+    id: credits
+    attributes:
+      label: Who made it?
+      description: Name the creator, faction, or organization and link to the original publication if you can. Let us know if this is your work or you helped make it.
   - type: dropdown
     id: perspective
     attributes:
       label: Kind of source
+      description: Choose the closest fit. You can explain any overlap below.
       options:
         - Official setting or organizer publication
         - Faction or creator publication
         - Firsthand participant account
         - Player fiction
         - Interview or documentary
+        - Build or technical documentation
         - Archive or another kind of source
     validations:
       required: true
   - type: textarea
     id: relevance
     attributes:
-      label: Why is it useful?
-      description: Explain what lore it contains and what it adds to the list.
+      label: What will readers find?
+      description: Tell us about the lore, character, experience, or history it documents, and what it adds to the list.
     validations:
       required: true
-  - type: input
+  - type: textarea
     id: chronology
     attributes:
-      label: Year, edition, or useful timestamp
-      description: Include both release year and story year if they differ.
+      label: Event, story, and publication years
+      description: Separate these if they differ. For participation years, include a supporting source and say whether it records plans, billing, or what happened. If a date is uncertain, say so.
   - type: textarea
     id: notes
     attributes:
-      label: Additional context
-      description: Mention spoilers, access requirements, your connection to the source, or anything else readers should know.
+      label: Anything else we should know?
+      description: Mention useful timestamps, major spoilers, or access requirements. For recordings, tell us whether you checked the title and description, part or all of the recording, or a transcript. Keep private posts and messages out of this public issue.

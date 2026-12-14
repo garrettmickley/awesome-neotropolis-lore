@@ -2,6 +2,9 @@ name: Correct an entry
 description: Report a broken link, factual error, or attribution problem.
 title: "Correction: "
 body:
+  - type: markdown
+    attributes:
+      value: Thanks for helping keep the list useful and its credits accurate. Tell us what needs attention; you don't need to propose a finished edit.
   - type: input
     id: entry
     attributes:
@@ -13,12 +16,16 @@ body:
     id: problem
     attributes:
       label: What needs to change?
+      description: Tell us about the broken link, incorrect year, missing creator credit, or description that needs a closer look.
     validations:
       required: true
   - type: textarea
     id: evidence
     attributes:
       label: Supporting source or replacement link
-      description: If a link failed, say whether you tried opening it in a normal browser.
-    validations:
-      required: true
+      description: Add a public source if you have one. For dates, distinguish the event or story year from publication year, and planned activity from confirmed participation. For a failed link, say whether you tried a normal browser.
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else we should know?
+      description: Your connection to the source, access restrictions, or a spoiler note may help. Please keep private posts, messages, and personal information out of this public issue.

@@ -16,4 +16,9 @@ exclude = [
     '^https://geardrops\.substack\.com/p/making-people-cry-with-tarot$',
     '^https://medium\.com/no-proscenium/a-double-dose-of-neotropolis-podcast-b5cad9fd6f73$',
     '^https://www\.patreon\.com/u84030408/posts/neotropolis-2022-92176499$',
+
+    # The wiki returned 403 to a normal automated HTTP request on 2026-12-14.
+    # Its public landing-page text was independently reviewed on that date.
+    # This exact page still needs manual review; individual wiki pages vary.
+    '^https://neotropolis\.fandom\.com/wiki/Neotropolis_Infonet_Wiki$',
 ]
