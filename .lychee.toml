@@ -7,3 +7,13 @@ max_retries = 2
 timeout = 30
 retry_wait_time = 5
 exclude_all_private = true
+
+# These exact sources returned HTTP 403 to GitHub Actions on 2026-12-14.
+# Their published article content was retrieved independently on the same date.
+# Recheck these sources when maintaining the list; remove an exception if
+# automated access works again. Do not treat these URLs as automatically checked.
+exclude = [
+    '^https://geardrops\.substack\.com/p/making-people-cry-with-tarot$',
+    '^https://medium\.com/no-proscenium/a-double-dose-of-neotropolis-podcast-b5cad9fd6f73$',
+    '^https://www\.patreon\.com/u84030408/posts/neotropolis-2022-92176499$',
+]

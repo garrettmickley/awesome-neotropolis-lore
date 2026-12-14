@@ -50,6 +50,8 @@ npm test
 
 The separate link workflow can detect an unavailable page. A timeout, rate limit, sign-in requirement, or rejection of automated requests needs human review before removing a useful resource. Document a verified replacement or an archived copy in the pull request.
 
+Known access restrictions are recorded as exact URL exceptions in `.lychee.toml`, with the reason and date of independent content review. These sources still need manual review when maintaining the list. Remove an exception when automated access works again. Avoid excluding an entire host or accepting all error responses.
+
 ## Correct an entry
 
 Use the [correction form](https://github.com/garrettmickley/awesome-neotropolis-lore/issues/new?template=correction.yml) for a bad URL, incorrect date, misleading description, or source attribution. Include the affected entry and supporting evidence. A faction or creator's own correction is especially useful.
