@@ -1,0 +1,21 @@
+{
+  "name": "awesome-neotropolis-lore",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Curated resources about Neotropolis lore, factions, characters, and history.",
+  "license": "CC0-1.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/garrettmickley/awesome-neotropolis-lore.git"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "awesome-lint",
+    "lint": "awesome-lint"
+  },
+  "devDependencies": {
+    "awesome-lint": "2.3.0"
+  }
+}

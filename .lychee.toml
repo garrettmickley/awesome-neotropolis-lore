@@ -1,0 +1,9 @@
+# Social and video hosts sometimes reject automated requests.
+# Review a failed URL in a browser before removing a historical source.
+max_concurrency = 4
+host_concurrency = 1
+host_request_interval = "1s"
+max_retries = 2
+timeout = 30
+retry_wait_time = 5
+exclude_all_private = true

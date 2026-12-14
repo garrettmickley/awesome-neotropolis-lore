@@ -1,0 +1,29 @@
+name: Check links
+
+on:
+  schedule:
+    - cron: '23 14 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out the list
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Check public links and write a job summary
+        uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
+        with:
+          args: --config .lychee.toml readme.md contributing.md
+          lycheeVersion: v0.24.2
+          format: markdown
+          output: lychee-report.md
+          jobSummary: true
+          fail: true
+          token: ${{ secrets.GITHUB_TOKEN }}

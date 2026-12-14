@@ -1,0 +1,46 @@
+name: Suggest a resource
+description: Add a useful source of Neotropolis lore.
+title: "Add resource: "
+body:
+  - type: input
+    id: title
+    attributes:
+      label: Resource title
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Direct public URL
+    validations:
+      required: true
+  - type: dropdown
+    id: perspective
+    attributes:
+      label: Kind of source
+      options:
+        - Official setting or organizer publication
+        - Faction or creator publication
+        - Firsthand participant account
+        - Player fiction
+        - Interview or documentary
+        - Archive or another kind of source
+    validations:
+      required: true
+  - type: textarea
+    id: relevance
+    attributes:
+      label: Why is it useful?
+      description: Explain what lore it contains and what it adds to the list.
+    validations:
+      required: true
+  - type: input
+    id: chronology
+    attributes:
+      label: Year, edition, or useful timestamp
+      description: Include both release year and story year if they differ.
+  - type: textarea
+    id: notes
+    attributes:
+      label: Additional context
+      description: Mention spoilers, access requirements, your connection to the source, or anything else readers should know.
