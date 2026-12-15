@@ -1,14 +1,12 @@
-# Awesome Neotropolis Lore [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+# Awesome Neotropolis Lore — Unofficial Fan Directory [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> Stories, history, characters, factions, and transmissions from the world of Neotropolis.
+> An unofficial fan directory of links to Neotropolis lore, event history, and community creations.
 
-Every year, the citizens of Kepler-609c add something new to the world of Neotropolis. Some of those stories come from the organizers, while others come from the factions, performers, artists, and players who make the city their home.
+**An unofficial fan directory.** This project is assembled and maintained by fans. It is not affiliated with, authorized, approved, sponsored, or endorsed by Neotropolis, its Story Team, Wasteland Weekend, Wasteland World, or their organizers.
 
-Much of that history lives in scattered videos, old websites, character biographies, faction publications, and stories people have shared after returning from the desert.
+**Official Neotropolis story and lore are created and curated by the Neotropolis Story Team.** This directory links to official publications and separately identified unofficial community material. Inclusion here does not make a story part of the official lore.
 
-This list brings those resources together, celebrates the people behind them, and helps keep their stories from being lost to time.
-
-**An unofficial community project.** This directory is assembled and maintained by fans. It is not affiliated with, authorized, approved, sponsored, or endorsed by Neotropolis, Wasteland Weekend, Wasteland World, or their organizers.
+A lot of Neotropolis history lives in broadcasts, old faction websites, interviews, photographs, and stories people bring home from the desert. This directory helps fans find those original sources and the people behind them.
 
 AI-powered tools, including search engines such as Google, were used to assist with research for this directory. Community contributions, firsthand knowledge, and corrections are encouraged.
 
@@ -18,21 +16,21 @@ Looking for resources beyond the lore? Visit [Awesome Neotropolis][awesome-neotr
 
 - [Official Lore and Setting](#official-lore-and-setting)
 - [Official N3 Broadcasts](#official-n3-broadcasts)
-- [Factions and Campaigns](#factions-and-campaigns)
-- [Characters and Personal Histories](#characters-and-personal-histories)
-- [In-World Media and Publications](#in-world-media-and-publications)
+- [Unofficial Faction Stories and Campaigns](#unofficial-faction-stories-and-campaigns)
+- [Unofficial Character Stories](#unofficial-character-stories)
+- [Community Media and Artist Portfolios](#community-media-and-artist-portfolios)
 - [Origins and Annual Archives](#origins-and-annual-archives)
 - [Community Reference Projects](#community-reference-projects)
 - [Participant Accounts](#participant-accounts)
-- [Player Fiction](#player-fiction)
-- [Makers and Worldbuilding](#makers-and-worldbuilding)
+- [Unofficial Player Fiction](#unofficial-player-fiction)
+- [Makers and Community Experiences](#makers-and-community-experiences)
 - [Creator Interviews and Debriefs](#creator-interviews-and-debriefs)
 - [Films and Photography](#films-and-photography)
 - [Music and Nightlife](#music-and-nightlife)
 
-**Reading the stories.** Neotropolis is a shared world. The organizers establish its official setting, but the people who inhabit it bring their own stories, characters, and perspectives. This directory identifies official setting material, faction-authored lore, firsthand accounts, and player fiction wherever possible.
+**Official lore and community stories.** Start with the official resources below for the Story Team’s setting and story. Faction backstories, player fiction, independent broadcasts, and participant recollections are unofficial community material unless the Story Team identifies them as part of the official story. Taking part in the event, or being linked from an event page, does not by itself establish that status.
 
-We welcome different perspectives without declaring any independent story official canon. Where accounts disagree, we preserve those differences rather than inventing an explanation. Some resources contain spoilers for previous events.
+This directory does not determine canon or resolve story questions on the Story Team’s behalf. When a community account differs from official lore, the Story Team’s official material is authoritative for the official story. Some linked resources contain spoilers.
 
 ## Official Lore and Setting
 
@@ -55,7 +53,7 @@ We welcome different perspectives without declaring any independent story offici
 - [N3: Story recap of 2225](https://www.youtube.com/watch?v=qX0mTrrpFdU) - Official retrospective of the 2025 storyline, published April 7, 2026.
 - [N3: 2026 main broadcast](https://www.youtube.com/watch?v=vcm2Aq_ftNw) - The official news briefing for the fifth festival and the situation in 2226.
 
-## Factions and Campaigns
+## Unofficial Faction Stories and Campaigns
 
 - [Alleycat Asset Acquisitions: Playing the LARP](https://www.alleycat.agency/experience/larp) - Faction's introduction to its fictional bounty business, player roles, registration, and supporting street services.
 - [Alleycat Event Archive (2022–2026)](https://www.alleycat.agency/events) - The creators’ annual retrospectives document five years of bounty hunting, recurring player rivalries, and the devices that helped turn encounters into stories.
@@ -72,13 +70,13 @@ We welcome different perspectives without declaring any independent story offici
 - [The Underdark: Kepler 609C](https://www.underdarkneo.com/keplar-609c) - Faction-authored planetary history and campaign premise explaining its interest in Kepler and promethium.
 - [The Underdark: Project VOID](https://www.underdarkneo.com/projectvoid) - Faction mission framework describing agent training, specialist disciplines, and progression through its ongoing campaign.
 
-## Characters and Personal Histories
+## Unofficial Character Stories
 
 - [Neobums Epilogue: Where Are They Now? (2025)](https://protagonist4hire.blogspot.com/2025/12/neobums-epilogue-where-are-they-now.html) - Shawn Thorsson’s December photo essay continues the Neobums’ fictional lives after the 2025 festival.
 - [Ticker’s Fix-it](https://brynncaputo.com/experiences/tickers-repair-service) - Brynn Caputo’s freelance technician character and the improvised repair scenes that helped newcomers find their way into roleplay.
 - [The Underdark: Members](https://www.underdarkneo.com/members) - Meet the faction’s characters through their own backstories and portraits, including leaders, specialists, and agents.
 
-## In-World Media and Publications
+## Community Media and Artist Portfolios
 
 - [Mark Matcho’s Neotropolis Posters](https://altpick.com/matcho/covers-and-posters) - Creator portfolio preserving Neotropolis poster art, including MegaMall and Atomic Cafe designs. Look for the Neotropolis captions among the other work.
 - [Network 42, the Neotropolis Broadcast Network Is Hiring!](https://theapocalypsepost.podbean.com/e/network-42-the-neotropolis-broadcast-network-is-hiring/) - The Apocalypse Post’s March 2024 interview introducing community broadcaster Network 42 and Neo Rebel Radio, with their fictional identities and plans for the city.
@@ -112,12 +110,12 @@ We welcome different perspectives without declaring any independent story offici
 - [Neotropolis 2022 — Augmentation Limitless](https://www.patreon.com/u84030408/posts/neotropolis-2022-92176499) - Public firsthand retrospective, published in 2023, describing the inaugural festival's streets, barter, characters, and encounters.
 - [Starside Armory’s Neotropolis Guide](https://www.starsidearmory.com/intel/neotropolis) - Participant perspective on character play, barter, gifts, and encounters that help newcomers find their place in the city. Practical advice reflects the guide’s own edition.
 
-## Player Fiction
+## Unofficial Player Fiction
 
 - [Kepler 609C Adventures (2025)](https://synescape.wordpress.com/2025/04/30/neotropolis-kepler-609c-adventures/) - Synescape's explicitly fictionalized character narrative inspired by festival play and outside science fiction.
 - [Year 2: Growing Roots (2026)](https://synescape.wordpress.com/2026/05/06/neotropolis-year-2-growing-roots/) - Sequel to Synescape's player fiction, following the character Y through another imagined account of Neotropolis adventures.
 
-## Makers and Worldbuilding
+## Makers and Community Experiences
 
 - [Alleycat Open Source](https://www.alleycat.agency/open-source) - Faction creators' entry point to the hardware and software behind their physical bounty-hunting game.
 - [Crimlin's Foible](https://brynncaputo.com/experiences/termtech) - Brynn Caputo’s design and prototype documentation for a proposed Neotropolis hacking quest, with its story premise and custom terminal puzzles.
@@ -161,7 +159,7 @@ Know a useful source, a missing faction history, or a better link? Read the [con
 
 ### Help Preserve Neo’s History
 
-Have an old faction website, a character biography, a broadcast, a zine, or a photo of an in-world document that deserves to be remembered? We’d love to help people find it. Stories from ordinary nights on the grid matter just as much as the big moments.
+Have an old faction website, a character biography, a broadcast, a zine, or a photo of an in-world document that deserves to be remembered? We’d love to help people find it. Personal memories and small community projects are welcome here, too.
 
 Share a public link and whatever you know about who made it and when. Please only share material that its creators have made public or given permission to share. Small corrections and half-remembered leads are welcome; we can work together to check them.
 

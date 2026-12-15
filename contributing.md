@@ -1,5 +1,7 @@
 # Contributing to Awesome Neotropolis Lore
 
+This is an unofficial fan directory, not affiliated with Neotropolis or its Story Team. The Story Team creates and curates the official Neotropolis story and lore.
+
 Thanks for helping keep Neo's stories easy to find. A contribution can be one overlooked build diary, a missing creator credit, an old broadcast, or a correction to a year.
 
 ## Suggest a resource
@@ -23,7 +25,9 @@ Link to public material that its creator has shared or permitted others to share
 
 ## Sources, dates, and stories
 
-Start with the organizers' setting material. Faction-created stories, firsthand recollections, and player fiction add other perspectives; describe which kind of source you are linking. Inclusion here does not make a story official canon. N3 broadcasts speak in character, so treat them accordingly.
+Identify official Story Team and organizer publications clearly and put them first. Label faction stories, participant accounts, and player fiction as unofficial community material unless an official Story Team source identifies them otherwise. We collect links and preserve attribution; we do not decide what becomes official lore. N3 broadcasts are official publications that speak in character.
+
+Event attendance, faction placement, a performer credit, or a link from an event page does not by itself make someone's story official canon. Support any claim of official story status with a direct official source. When community material differs from official lore, the Story Team's official material is authoritative for the official story.
 
 Keep event and publication years separate when they differ. A broadcast released before the 2026 festival may recap the story of 2225. For an in-world year, keep the two-century offset explicit.
 

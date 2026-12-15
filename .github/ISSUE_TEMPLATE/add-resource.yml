@@ -4,7 +4,7 @@ title: "Add resource: "
 body:
   - type: markdown
     attributes:
-      value: Thanks for helping people find more of Neo. A useful link and a little context are enough to start. Your own work is welcome.
+      value: Thanks for helping people find more of Neo. This is an unofficial fan directory; the Neotropolis Story Team creates and curates the official lore. A useful link and a little context are enough to start. Your own work is welcome.
   - type: input
     id: title
     attributes:
@@ -27,12 +27,12 @@ body:
     id: perspective
     attributes:
       label: Kind of source
-      description: Choose the closest fit. You can explain any overlap below.
+      description: Choose the closest fit. If you identify story material as official, include a direct Story Team or organizer source below.
       options:
-        - Official setting or organizer publication
-        - Faction or creator publication
+        - Official Story Team or organizer publication
+        - Unofficial faction or creator publication
         - Firsthand participant account
-        - Player fiction
+        - Unofficial player fiction
         - Interview or documentary
         - Build or technical documentation
         - Archive or another kind of source
